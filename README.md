@@ -15,7 +15,7 @@ InkHear is a local-first meeting assistant for macOS. It transcribes conversatio
 | Listen | Capture microphone and system audio without inviting a bot. Follow the local Qwen transcript and review speaker labels. |
 | Participate | Ask a question about the discussion, request a follow-up question or draft a reply. Save frequently used prompts. |
 | Take notes | Mark important moments and use the recent transcript to complete a thought. |
-| Share | Use the same transcript to generate a project update or a cross-team report. Choose the report language and export an editable Word document. |
+| Share | Apply different custom templates to the same transcript to generate meeting minutes in different formats. Choose the output language and export an editable Word document. |
 | Follow up | Organize meetings by project, search past discussions and track open tasks. |
 
 For example, during a project review you can ask *“Which deadlines did we agree on, and which were only proposed?”* After the call, use your notes and the transcript to prepare a short update for the team.
